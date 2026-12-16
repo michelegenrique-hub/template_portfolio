@@ -17,7 +17,7 @@ Cientista de Dados júnior, com domínio prático em Python, SQL e Power BI, apl
 
 ## Projetos:
 
-* **Como usar o Histograma para Data Science:** 
+* **Analise de dados Airbnb - Lisboa: https://github.com/michelegenrique-hub/template_portfolio/blob/master/Analisando_os_Dados_do_Airbnb.ipynb
 
 
 ---
