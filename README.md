@@ -7,17 +7,17 @@
 
 # Michele Genrique Azevedo
 
-Cientista de Dados júnior, com domínio prático em Python, SQL e Power BI, aplicados na construção de soluções para problemas reais. Combino raciocínio analítico, atenção aos detalhes e capacidade de aprendizado acelerado — características desenvolvidas ao longo da minha trajetória profissional e reforçadas pela formação em Ciência de Dados e Inteligência Artificial (Data Tech Florida, 140h). Busco constante evolução técnica, unindo disciplina e foco em resultados para transformar dados em decisões.
+Cientista de Dados Júnior, com conhecimentos em Python, SQL e Power BI. Tenho formação em Ciência de Dados e Inteligência Artificial pela Data Tech Florida (140 horas), que contribuiu para o desenvolvimento das minhas habilidades em análise, tratamento e visualização de dados. Tenho perfil analítico, atenção aos detalhes e interesse em explorar dados, identificar padrões e gerar insights relevantes. Busco aprimorar continuamente meus conhecimentos e contribuir para soluções que transformem dados em informações úteis para a tomada de decisões.
 
 **Background in:** Python, Machine Learning, BI e SQL.
 
 **Links:**
-* [LinkedIn]((https://www.linkedin.com/in/michele-genrique-azevedo-18218838b/)
+* LinkedIn:  https://www.linkedin.com/in/michele-genrique-azevedo-18218838b/
 
 
 ## Projetos:
 
-* **Analise de dados Airbnb - Lisboa: https://github.com/michelegenrique-hub/template_portfolio/blob/master/Analisando_os_Dados_do_Airbnb.ipynb
+* Projeto Airbnb: https://github.com/michelegenrique-hub/template_portfolio/blob/master/Analisando_os_Dados_do_Airbnb.ipynb
 
 
 ---
